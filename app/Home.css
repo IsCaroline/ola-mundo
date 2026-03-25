@@ -1,0 +1,11 @@
+body{
+    background-color: rgb(204, 172, 154);
+    color: rgb(97, 43, 41);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.titulo{
+    color: rgb(49, 32, 32);
+    text-align: center;
+    font-size: 22px;
+}

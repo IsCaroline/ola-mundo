@@ -1,0 +1,21 @@
+
+table tr:hover{
+    background-color: #ebebeb;
+    cursor: pointer;
+}
+
+.zap{
+    width: 90px;
+    position: fixed;
+    z-index: -1; 
+    right: 50px;
+    bottom: 50px;
+}
+
+/* 
+position absolute 
+z-index 
+
+position fixed 
+top 0
+*/

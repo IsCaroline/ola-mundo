@@ -1,0 +1,64 @@
+h1 {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+table {
+    border-radius: 20px;
+    /* socorro isso n ta funcionando */
+    border: 1px solid #ff83ac;
+    /* socorro isso n ta funcionando */
+    box-shadow: 0 8px 25px #0014;
+    width: 80%;
+    /* define largura */
+    margin: 0 auto;
+    /* centraliza horizontalmente */
+    overflow: hidden;
+
+    /* funciona como eu quero quando coloco: overflow: hidden;
+mas se eu uso, não consigo dar cor a borda*/
+
+}
+
+tr {
+    padding: 10px;
+    /* pq isso ta errado? no TR n funciona mas no TH sim */
+    background-color: #ff92b6;
+    color: #ffffff;
+    text-align: center;
+}
+
+th {
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    background-color: #ffffff;
+    color: #ff92b6;
+    text-align: center;
+}
+
+form {
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    /* socorro isso n ta funcionando */
+    border: 1px solid #ff83ac;
+    /* socorro isso n ta funcionando */
+    box-shadow: 0 8px 25px #0014;
+    width: 20%;
+    /* define largura */
+    margin: 0 auto;
+    /* centraliza horizontalmente */
+    overflow: hidden;
+}
+
+button {
+    border: #ff92b6;
+    background-color: #ff83ac;
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 10px;
+    overflow: hidden;
+}
